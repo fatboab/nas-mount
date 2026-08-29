@@ -1,0 +1,14 @@
+# Example config for nas-mount.sh
+# Copy to ~/.config/nas-mount/config and edit, or point at it with:
+#   nas-mount.sh --config /path/to/this/file ...
+
+# NAS hostname or IP. Required — no built-in default.
+NAS_HOST=192.168.178.58
+
+# Local base directory shares get mounted under (as MOUNT_BASE/<share-name>).
+# Optional — defaults to /mnt/nas if not set here, via --mount-base, or
+# via the NASMOUNT_MOUNT_BASE environment variable.
+MOUNT_BASE=/mnt/nas
+
+# Extra NFS mount options, e.g. "ro,vers=4.1". Optional, blank by default.
+NFS_OPTIONS=
